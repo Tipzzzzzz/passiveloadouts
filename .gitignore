@@ -1,0 +1,11 @@
+bin/
+obj/
+/out/
+*.dll
+*.pdb
+*.zip
+*.nupkg
+.vs/
+.vscode/
+.idea/
+*.user
