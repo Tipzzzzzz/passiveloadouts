@@ -53,7 +53,7 @@ removing the mod if you need those items without it.
 
 ## Compatibility
 
-Targets LocalExile `0.8.0-beta`, `0.9.0-beta` and `0.9.1-beta`. The server uses APIs added after `0.7.3-beta`.
+Targets LocalExile `0.8.0-beta`, `0.9.0-beta`, `0.9.1-beta` and `0.10.0-beta`. The server uses APIs added after `0.7.3-beta`.
 
 ## Install
 
@@ -78,4 +78,4 @@ The release ZIP holds `mod.json`, `passiveloadouts.dll` and `passiveloadouts.Cli
 ## License
 
 [Apache License 2.0](LICENSE). Moved here from
-[LocalExile-Mods](https://github.com/LocalExile/LocalExile-Mods), where it was released up to version 1.1.4, with fixes from its maintainers.
+[LocalExile-Mods](https://github.com/LocalExile/LocalExile-Mods), where it was released up to version 1.1.5, with fixes from its maintainers.
